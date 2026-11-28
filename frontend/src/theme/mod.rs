@@ -257,7 +257,9 @@ mod tests {
     #[test]
     fn font_weights_and_line_heights_come_from_the_typography_tokens() {
         let css = get_all_styles();
-        let body = css.split_once("--font-weight-medium").map_or(css, |(_, rest)| rest);
+        let body = css
+            .split_once("--font-weight-medium")
+            .map_or(css, |(_, rest)| rest);
         for property in ["font-weight:", "line-height:"] {
             for declaration in body.split(property).skip(1) {
                 let value = declaration

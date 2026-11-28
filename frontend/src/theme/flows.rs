@@ -5,7 +5,7 @@ pub const FLOWS_CSS: &str = r#"
 .form-input--code {
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   resize: vertical;
 }
 
@@ -33,7 +33,7 @@ pub const FLOWS_CSS: &str = r#"
   border-left: 3px solid var(--step-accent, var(--primary));
   border-radius: var(--radius-sm);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   max-width: 190px;
 }
@@ -64,8 +64,8 @@ pub const FLOWS_CSS: &str = r#"
   background: color-mix(in srgb, var(--step-accent, var(--primary)) 16%, transparent);
   color: var(--step-accent, var(--primary));
   font-size: var(--font-size-xs);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
   flex-shrink: 0;
 }
 
@@ -179,7 +179,7 @@ pub const FLOWS_CSS: &str = r#"
 
 .flow-title-input {
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   padding: var(--space-hair) var(--space-1);
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
@@ -221,11 +221,11 @@ pub const FLOWS_CSS: &str = r#"
   padding: var(--space-hair) var(--space-1);
   border-radius: var(--radius-pill);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   border: 1px solid var(--border-color);
   background: var(--bg-subtle);
   color: var(--text-dim);
-  line-height: 1.35;
+  line-height: var(--line-height-snug);
 }
 
 .flow-pill--libraries {
@@ -287,7 +287,7 @@ pub const FLOWS_CSS: &str = r#"
   background: var(--warning-bg);
   color: var(--warning);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .flow-cmd-btn__count.is-error {
@@ -385,7 +385,7 @@ pub const FLOWS_CSS: &str = r#"
 .flow-diagnostics__title {
   margin: 0;
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -430,7 +430,7 @@ pub const FLOWS_CSS: &str = r#"
 
 .flow-diagnostic-item__level {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   flex-shrink: 0;
@@ -514,7 +514,7 @@ pub const FLOWS_CSS: &str = r#"
 .flow-start__title {
   margin: 0;
   font-size: var(--font-size-2xl);
-  line-height: 1.1;
+  line-height: var(--line-height-tight);
 }
 
 .flow-start__body {
@@ -567,7 +567,7 @@ pub const FLOWS_CSS: &str = r#"
 }
 
 .flow-start__card-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 .flow-start__card-desc {

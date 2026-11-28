@@ -255,6 +255,27 @@ mod tests {
     }
 
     #[test]
+    fn font_weights_and_line_heights_come_from_the_typography_tokens() {
+        let css = get_all_styles();
+        let body = css.split_once("--font-weight-medium").map_or(css, |(_, rest)| rest);
+        for property in ["font-weight:", "line-height:"] {
+            for declaration in body.split(property).skip(1) {
+                let value = declaration
+                    .split([';', '}'])
+                    .next()
+                    .unwrap_or_default()
+                    .trim();
+                let allowed = value.starts_with("var(")
+                    || matches!(value, "inherit" | "normal" | "unset" | "initial");
+                assert!(
+                    allowed,
+                    "{property} littéral {value} : utiliser var(--font-weight-*) ou var(--line-height-*)"
+                );
+            }
+        }
+    }
+
+    #[test]
     fn container_queries_only_use_the_declared_widths_and_have_a_container() {
         let styles = get_all_styles();
         assert!(styles.matches("container-type: inline-size;").count() >= 2);

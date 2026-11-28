@@ -43,7 +43,7 @@ pub const PLUGINS_CSS: &str = r#"
   background: transparent;
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   padding: var(--space-xs) var(--space-1h);
   border-radius: var(--radius-pill);
   cursor: pointer;
@@ -80,7 +80,7 @@ pub const PLUGINS_CSS: &str = r#"
 .store-section__title {
   margin: 0;
   font-size: var(--font-size-lg);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   letter-spacing: -0.01em;
 }
@@ -147,7 +147,7 @@ pub const PLUGINS_CSS: &str = r#"
 .featured-pack__title {
   margin: 0;
   font-size: var(--font-size-lg);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -155,7 +155,7 @@ pub const PLUGINS_CSS: &str = r#"
   margin: 0;
   font-size: var(--font-size-sm);
   color: var(--text-dim);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -267,7 +267,7 @@ pub const PLUGINS_CSS: &str = r#"
 .store-card__title {
   margin: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -278,7 +278,7 @@ pub const PLUGINS_CSS: &str = r#"
   margin: 0;
   font-size: var(--font-size-sm);
   color: var(--text-dim);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -369,7 +369,7 @@ pub const PLUGINS_CSS: &str = r#"
 .status-banner__title {
   margin: 0;
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -445,7 +445,7 @@ pub const PLUGINS_CSS: &str = r#"
   border: 1px solid var(--border-color);
   border-left: 3px solid var(--component-accent, var(--primary));
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
 }
 
@@ -462,7 +462,7 @@ pub const PLUGINS_CSS: &str = r#"
 
 .flow-mini__more {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
   padding: var(--space-hair) var(--space-xs);
 }
@@ -496,7 +496,7 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__connector {
   display: flex;
   justify-content: center;
-  line-height: 1;
+  line-height: var(--line-height-none);
 }
 
 .flow-diagram__arrow {
@@ -533,7 +533,7 @@ pub const PLUGINS_CSS: &str = r#"
 
 .flow-diagram__port {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--primary);
   background: var(--primary-bg);
   padding: var(--space-hair) var(--space-1);
@@ -568,7 +568,7 @@ pub const PLUGINS_CSS: &str = r#"
 
 .flow-diagram__node-title {
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -604,7 +604,7 @@ pub const PLUGINS_CSS: &str = r#"
 .tok-comment { color: var(--text-dim); font-style: italic; }
 .tok-string { color: var(--success); }
 .tok-number { color: var(--warning); }
-.tok-keyword { color: var(--primary); font-weight: 600; }
+.tok-keyword { color: var(--primary); font-weight: var(--font-weight-semibold); }
 .tok-function { color: var(--info); }
 .tok-variable { color: var(--accent); }
 .tok-operator { color: var(--text-dim); }

@@ -51,7 +51,7 @@ pub const SCRIPTS_CSS: &str = r#"
   background: var(--bg-subtle);
   font-family: var(--font-mono);
   font-size: var(--font-size-sm);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   tab-size: 2;
 }
 
@@ -73,8 +73,8 @@ pub const SCRIPTS_CSS: &str = r#"
 .diag-warning { text-decoration: underline wavy var(--warning); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .diag-information { text-decoration: underline dotted var(--info); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .diag-hint { text-decoration: underline dotted var(--text-dim); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.code-editor__gutter .diag-error { color: var(--danger); font-weight: 600; }
-.code-editor__gutter .diag-warning { color: var(--warning); font-weight: 600; }
+.code-editor__gutter .diag-error { color: var(--danger); font-weight: var(--font-weight-semibold); }
+.code-editor__gutter .diag-warning { color: var(--warning); font-weight: var(--font-weight-semibold); }
 .code-editor__gutter .diag-information { color: var(--info); }
 .code-editor__gutter li { text-decoration: none; }
 

@@ -5,12 +5,12 @@ pub const FLOWS_CSS: &str = r#"
 .form-input--code {
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   resize: vertical;
 }
 
 .flow-card__pipeline {
-  padding: 0.65rem 0.75rem;
+  padding: var(--space-1h) var(--space-1h);
   background: var(--bg-subtle);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -20,20 +20,20 @@ pub const FLOWS_CSS: &str = r#"
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem;
+  gap: var(--space-1);
 }
 
 .pipeline-step-node {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0.3rem 0.55rem;
+  gap: var(--space-1);
+  padding: var(--space-xs) var(--space-1);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-left: 3px solid var(--step-accent, var(--primary));
   border-radius: var(--radius-sm);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   max-width: 190px;
 }
@@ -59,13 +59,13 @@ pub const FLOWS_CSS: &str = r#"
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.05rem 0.3rem;
+  padding: var(--space-hair) var(--space-xs);
   border-radius: var(--radius-pill);
   background: color-mix(in srgb, var(--step-accent, var(--primary)) 16%, transparent);
   color: var(--step-accent, var(--primary));
   font-size: var(--font-size-xs);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
   flex-shrink: 0;
 }
 
@@ -97,7 +97,7 @@ pub const FLOWS_CSS: &str = r#"
 .flow-workbench__readonly,
 .flow-workbench__feedback {
   margin: 0;
-  padding: 0.45rem 1rem;
+  padding: var(--space-1) var(--space-2);
   font-size: var(--font-size-xs);
   border-bottom: 1px solid var(--border-subtle);
   background: var(--bg-card);
@@ -119,7 +119,7 @@ pub const FLOWS_CSS: &str = r#"
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.65rem;
+  gap: var(--space-1h);
   flex-wrap: wrap;
   pointer-events: none;
   z-index: 20;
@@ -129,9 +129,9 @@ pub const FLOWS_CSS: &str = r#"
   pointer-events: auto;
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: var(--space-1);
   min-height: 44px;
-  padding: 0.3rem 0.6rem;
+  padding: var(--space-xs) var(--space-1);
   background: var(--bg-glass);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -142,7 +142,7 @@ pub const FLOWS_CSS: &str = r#"
 }
 
 .flow-island--identity {
-  gap: 0.55rem;
+  gap: var(--space-1);
   min-width: 0;
 }
 
@@ -158,14 +158,14 @@ pub const FLOWS_CSS: &str = r#"
   width: 1px;
   height: 20px;
   background: var(--border-subtle);
-  margin: 0 0.1rem;
+  margin: 0 var(--space-hair);
 }
 
 .flow-command-bar__identity {
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-1);
   min-width: 0;
   flex-wrap: wrap;
 }
@@ -173,14 +173,14 @@ pub const FLOWS_CSS: &str = r#"
 .flow-command-bar__title-row {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-1);
   min-width: 0;
 }
 
 .flow-title-input {
   font-size: var(--font-size-sm);
-  font-weight: 700;
-  padding: 0.18rem 0.5rem;
+  font-weight: var(--font-weight-bold);
+  padding: var(--space-hair) var(--space-1);
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   background: transparent;
@@ -210,22 +210,22 @@ pub const FLOWS_CSS: &str = r#"
 .flow-command-bar__pills {
   display: flex;
   align-items: center;
-  gap: 0.38rem;
+  gap: var(--space-1);
   flex-wrap: wrap;
 }
 
 .flow-pill {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  padding: 0.12rem 0.5rem;
+  gap: var(--space-xs);
+  padding: var(--space-hair) var(--space-1);
   border-radius: var(--radius-pill);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   border: 1px solid var(--border-color);
   background: var(--bg-subtle);
   color: var(--text-dim);
-  line-height: 1.35;
+  line-height: var(--line-height-snug);
 }
 
 .flow-pill--libraries {
@@ -266,7 +266,7 @@ pub const FLOWS_CSS: &str = r#"
 .flow-command-bar__actions {
   display: flex;
   align-items: center;
-  gap: 0.45rem;
+  gap: var(--space-1);
   flex-wrap: wrap;
 }
 
@@ -282,12 +282,12 @@ pub const FLOWS_CSS: &str = r#"
   justify-content: center;
   min-width: 1.15rem;
   height: 1.15rem;
-  padding: 0 0.32rem;
+  padding: 0 var(--space-xs);
   border-radius: var(--radius-pill);
   background: var(--warning-bg);
   color: var(--warning);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .flow-cmd-btn__count.is-error {
@@ -326,7 +326,7 @@ pub const FLOWS_CSS: &str = r#"
 .flow-settings__toggle {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-1);
   font-size: var(--font-size-xs);
   color: var(--text-main);
   cursor: pointer;
@@ -363,29 +363,29 @@ pub const FLOWS_CSS: &str = r#"
 }
 
 .flow-diagnostics__inner {
-  padding: 0.75rem 1rem;
+  padding: var(--space-1h) var(--space-2);
   display: flex;
   flex-direction: column;
-  gap: 0.6rem;
+  gap: var(--space-1);
 }
 
 .flow-diagnostics__header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: var(--space-1h);
 }
 
 .flow-diagnostics__title-wrap {
   display: flex;
   align-items: center;
-  gap: 0.6rem;
+  gap: var(--space-1);
 }
 
 .flow-diagnostics__title {
   margin: 0;
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -397,14 +397,14 @@ pub const FLOWS_CSS: &str = r#"
 .flow-diagnostics__list {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
+  gap: var(--space-1);
 }
 
 .flow-diagnostic-item {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
-  padding: 0.45rem 0.65rem;
+  gap: var(--space-1h);
+  padding: var(--space-1) var(--space-1h);
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-color);
   background: var(--bg-subtle);
@@ -430,7 +430,7 @@ pub const FLOWS_CSS: &str = r#"
 
 .flow-diagnostic-item__level {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   flex-shrink: 0;
@@ -444,8 +444,8 @@ pub const FLOWS_CSS: &str = r#"
 .flow-headers__row {
   display: grid;
   grid-template-columns: 1fr 1fr auto;
-  gap: 0.5rem;
-  margin-bottom: 0.5rem;
+  gap: var(--space-1);
+  margin-bottom: var(--space-1);
 }
 
 .flow-condition__group {
@@ -471,11 +471,11 @@ pub const FLOWS_CSS: &str = r#"
     top: 8px;
     left: 8px;
     right: 8px;
-    gap: 0.4rem;
+    gap: var(--space-1);
   }
   .flow-island {
     min-height: 40px;
-    padding: 0.25rem 0.5rem;
+    padding: var(--space-xs) var(--space-1);
   }
   .flow-settings-drawer {
     position: absolute;
@@ -498,8 +498,8 @@ pub const FLOWS_CSS: &str = r#"
 .flow-start {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  padding: 1rem;
+  gap: var(--space-2);
+  padding: var(--space-2);
   max-width: 1240px;
   margin: 0 auto;
 }
@@ -508,19 +508,19 @@ pub const FLOWS_CSS: &str = r#"
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.4rem;
+  gap: var(--space-1);
 }
 
 .flow-start__title {
   margin: 0;
   font-size: var(--font-size-2xl);
-  line-height: 1.1;
+  line-height: var(--line-height-tight);
 }
 
 .flow-start__body {
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  gap: 1rem;
+  gap: var(--space-2);
   align-items: start;
 }
 
@@ -528,15 +528,15 @@ pub const FLOWS_CSS: &str = r#"
 .flow-start__side {
   display: flex;
   flex-direction: column;
-  gap: 0.9rem;
-  padding: 1rem;
+  gap: var(--space-2);
+  padding: var(--space-2);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
 }
 
 .flow-start__group-title {
-  margin: 0 0 0.5rem;
+  margin: 0 0 var(--space-1);
   font-size: var(--font-size-md);
   color: var(--text-dim);
 }
@@ -544,15 +544,15 @@ pub const FLOWS_CSS: &str = r#"
 .flow-start__grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
-  gap: 0.6rem;
+  gap: var(--space-1);
 }
 
 .flow-start__card {
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: var(--space-xs);
   min-height: 2.75rem;
-  padding: 0.6rem 0.75rem;
+  padding: var(--space-1) var(--space-1h);
   text-align: left;
   color: var(--text-main);
   background: var(--bg-elevated);
@@ -567,7 +567,7 @@ pub const FLOWS_CSS: &str = r#"
 }
 
 .flow-start__card-title {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 .flow-start__card-desc {

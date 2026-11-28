@@ -10,14 +10,14 @@ pub const COMPONENTS_CSS: &str = r#"
   min-height: var(--touch-target-compact);
   padding: 0.5rem 1rem;
   font-size: var(--font-size-sm);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   text-decoration: none;
   cursor: pointer;
   transition: all 0.15s ease-in-out;
   text-decoration: none;
-  line-height: 1.25;
+  line-height: var(--line-height-tight);
   white-space: nowrap;
   user-select: none;
   touch-action: manipulation;
@@ -134,8 +134,8 @@ pub const COMPONENTS_CSS: &str = r#"
   padding: 0.2rem 0.6rem;
   border-radius: var(--radius-pill);
   font-size: var(--font-size-xs);
-  font-weight: 600;
-  line-height: 1;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-none);
 }
 
 .status-dot {
@@ -203,7 +203,7 @@ pub const COMPONENTS_CSS: &str = r#"
 
 .data-table th {
   background-color: var(--bg-subtle);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
   font-size: var(--font-size-xs);
   text-transform: uppercase;
@@ -381,7 +381,7 @@ pub const COMPONENTS_CSS: &str = r#"
   border-radius: var(--radius-pill);
   background: var(--primary-bg);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--primary);
@@ -431,7 +431,7 @@ pub const COMPONENTS_CSS: &str = r#"
   color: var(--text-dim);
   font: inherit;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   cursor: pointer;
 }
 
@@ -447,7 +447,7 @@ pub const COMPONENTS_CSS: &str = r#"
   color: var(--text-dim);
   font: inherit;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   cursor: pointer;
 }
 
@@ -506,14 +506,14 @@ pub const COMPONENTS_CSS: &str = r#"
 .inspection-panel__title {
   margin: 0;
   font-size: var(--font-size-lg);
-  line-height: 1.3;
-  font-weight: 700;
+  line-height: var(--line-height-snug);
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
 .inspection-panel .inspection-panel__title {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-dim);
@@ -524,7 +524,7 @@ pub const COMPONENTS_CSS: &str = r#"
 .inspection-panel__facts {
   margin: 0;
   font-size: var(--font-size-sm);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   color: var(--text-dim);
 }
 
@@ -583,14 +583,14 @@ pub const COMPONENTS_CSS: &str = r#"
 
 .metric-label {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
 }
 
 .metric-value {
   font-size: var(--font-size-display);
-  font-weight: 700;
-  line-height: 1.1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
   color: var(--text-main);
   font-family: var(--font-mono);
 }
@@ -627,7 +627,7 @@ pub const COMPONENTS_CSS: &str = r#"
   font-size: var(--font-size-xs);
   color: var(--text-dim);
   margin-top: 0.5rem;
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
 }
 
 .workers-info-grid,
@@ -662,7 +662,7 @@ pub const COMPONENTS_CSS: &str = r#"
 
 .section-title {
   font-size: var(--font-size-xl);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -670,7 +670,7 @@ pub const COMPONENTS_CSS: &str = r#"
   font-size: var(--font-size-sm);
   color: var(--text-dim);
   margin-top: 0.25rem;
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
 }
 
 /* --- Formulaires et Champs de saisie --- */
@@ -681,7 +681,7 @@ pub const COMPONENTS_CSS: &str = r#"
 .form-label {
   display: block;
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   margin-bottom: 0.35rem;
 }
@@ -783,12 +783,12 @@ pub const COMPONENTS_CSS: &str = r#"
 
 .detail-term {
   color: var(--text-dim);
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
 }
 
 .detail-val {
   color: var(--text-main);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 .detail-row .detail-val {
@@ -884,7 +884,7 @@ dialog.app-dialog::backdrop {
 
 .dialog-title {
   font-size: var(--font-size-xl);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .dialog-body {
@@ -904,11 +904,11 @@ dialog.app-dialog::backdrop {
 }
 
 .text-danger { color: var(--danger-text); }
-.text-strong { font-weight: 600; color: var(--text-main); }
+.text-strong { font-weight: var(--font-weight-semibold); color: var(--text-main); }
 .text-dim { color: var(--text-dim); }
 .text-primary { color: var(--primary); }
 .text-mono { font-family: var(--font-mono); }
-.text-mono-strong { font-family: var(--font-mono); font-weight: 600; }
+.text-mono-strong { font-family: var(--font-mono); font-weight: var(--font-weight-semibold); }
 .text-sm { font-size: var(--font-size-xs); }
 .text-xs { font-size: var(--font-size-xs); color: var(--text-dim); }
 .cell-end { text-align: right; }
@@ -952,7 +952,7 @@ dialog.app-dialog::backdrop {
   align-items: center;
   justify-content: center;
 }
-.empty-state-title { margin: 0 0 0.5rem 0; font-size: var(--font-size-lg); font-weight: 600; color: var(--text-main); }
+.empty-state-title { margin: 0 0 0.5rem 0; font-size: var(--font-size-lg); font-weight: var(--font-weight-semibold); color: var(--text-main); }
 .empty-state-message { margin: 0 auto 1.25rem auto; max-width: 500px; font-size: var(--font-size-sm); color: var(--text-muted); }
 .empty-state__action { display: flex; justify-content: center; gap: 0.5rem; }
 dialog.app-dialog.dialog-narrow { max-width: 540px; }
@@ -1026,7 +1026,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 .live-progress__label {
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
   min-width: 2.5rem;
   text-align: right;
@@ -1062,7 +1062,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   box-shadow: var(--shadow-lg);
   color: var(--text-main);
   font-size: var(--font-size-xs);
-  line-height: 1.4;
+  line-height: var(--line-height-snug);
   animation: toastSlideIn 0.22s var(--ease-out);
 }
 
@@ -1221,7 +1221,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 }
 
 .cmd-palette__label {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -1241,7 +1241,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   border: 1px solid var(--border-color);
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -1342,7 +1342,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 .resource-card__title {
   margin: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1352,7 +1352,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 .resource-card__subtitle {
   font-size: var(--font-size-xs);
   color: var(--text-dim);
-  line-height: 1.35;
+  line-height: var(--line-height-snug);
 }
 
 .resource-card__badge {
@@ -1404,8 +1404,8 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   padding: 0.2rem 0.5rem;
   border-radius: var(--radius-sm);
   font-size: var(--font-size-xs);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
   border: 1px solid var(--border-subtle);
   background: var(--bg-subtle);
   color: var(--text-dim);
@@ -1437,7 +1437,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .ui-tag[data-tone="mono"] {
   font-family: var(--font-mono);
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   color: var(--text-main);
 }
 
@@ -1479,7 +1479,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .diagnostic-box__title {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -1548,7 +1548,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 .settings-help-details__summary {
   padding: 0.6rem 0.85rem;
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   cursor: pointer;
   user-select: none;
@@ -1661,7 +1661,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 .settings-fieldset__legend {
   padding: 0 0.35rem;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -1753,7 +1753,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   background: var(--bg-subtle);
   color: var(--text-main);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
   transition: border-color 0.14s ease, background-color 0.14s ease;
 }
@@ -1770,7 +1770,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .folder-picker__ro-pill {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   padding: 0.05rem 0.3rem;
   border-radius: var(--radius-sm);
   background: var(--warning-bg);
@@ -1821,7 +1821,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .folder-picker__crumb.is-current {
   color: var(--text-main);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .folder-picker__toolbar-actions {
@@ -1947,7 +1947,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
 }
 
 .folder-picker__file {
@@ -1966,7 +1966,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .folder-picker__badge {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   padding: 0.1rem 0.4rem;
   border-radius: var(--radius-pill);
   background: var(--bg-subtle);
@@ -2046,7 +2046,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   border-radius: var(--radius-pill);
   padding: 0.35rem 0.7rem;
   font-size: var(--font-size-xs);
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
   text-align: left;
   transition: background-color 0.15s ease, border-color 0.15s ease;
@@ -2093,7 +2093,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
 
 .ai-chat__msg-role {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-muted);
@@ -2104,7 +2104,7 @@ dialog.app-dialog.dialog-narrow { max-width: 540px; }
   flex-direction: column;
   gap: 0.4rem;
   font-size: var(--font-size-sm);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   color: var(--text-main);
   word-break: break-word;
 }

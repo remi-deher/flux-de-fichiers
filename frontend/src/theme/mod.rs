@@ -229,6 +229,32 @@ mod tests {
     }
 
     #[test]
+    fn spacing_of_the_flow_script_and_catalogue_screens_comes_from_the_space_scale() {
+        const SPACING_PROPERTIES: [&str; 3] = ["padding", "margin", "gap"];
+        for (name, css) in [
+            ("flows", FLOWS_CSS),
+            ("scripts", SCRIPTS_CSS),
+            ("plugins", PLUGINS_CSS),
+        ] {
+            for line in css.lines() {
+                let Some((property, value)) = line.trim().split_once(':') else {
+                    continue;
+                };
+                let is_spacing = SPACING_PROPERTIES
+                    .iter()
+                    .any(|prefix| property.starts_with(prefix));
+                let has_literal_length = value
+                    .split_whitespace()
+                    .any(|token| token.trim_end_matches(';').ends_with("rem"));
+                assert!(
+                    !(is_spacing && has_literal_length),
+                    "{name} : espacement littéral « {line} », utiliser var(--space-*)"
+                );
+            }
+        }
+    }
+
+    #[test]
     fn container_queries_only_use_the_declared_widths_and_have_a_container() {
         let styles = get_all_styles();
         assert!(styles.matches("container-type: inline-size;").count() >= 2);

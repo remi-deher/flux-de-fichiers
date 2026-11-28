@@ -113,8 +113,12 @@ pub fn generate_global_tokens_css() -> String {
   --control-check-size: 16px;
 
   /* --- Échelle d'espacement (mise en page aérée) --- */
+  --space-hair: 0.125rem;
+  --space-xs: 0.25rem;
   --space-1: 0.5rem;
+  --space-1h: 0.75rem;
   --space-2: 1rem;
+  --space-2h: 1.25rem;
   --space-3: 1.5rem;
   --space-4: 2rem;
 

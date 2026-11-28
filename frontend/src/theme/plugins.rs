@@ -6,8 +6,8 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.75rem;
-  margin-bottom: 1.25rem;
+  gap: var(--space-1h);
+  margin-bottom: var(--space-2h);
 }
 
 .store-toolbar > .stat-strip {
@@ -20,18 +20,18 @@ pub const PLUGINS_CSS: &str = r#"
   flex-wrap: wrap;
   align-items: center;
   justify-content: flex-end;
-  gap: 0.75rem;
+  gap: var(--space-1h);
 }
 
 .page-subnav__tab {
-  gap: 0.45rem;
+  gap: var(--space-1);
 }
 
 .store-segmented {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  padding: 0.2rem;
+  gap: var(--space-xs);
+  padding: var(--space-xs);
   background: var(--bg-elevated);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-pill);
@@ -43,8 +43,8 @@ pub const PLUGINS_CSS: &str = r#"
   background: transparent;
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 600;
-  padding: 0.35rem 0.8rem;
+  font-weight: var(--font-weight-semibold);
+  padding: var(--space-xs) var(--space-1h);
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: background 140ms ease, color 140ms ease;
@@ -61,11 +61,11 @@ pub const PLUGINS_CSS: &str = r#"
 
 /* --- En-têtes de section du Store --- */
 .store-section {
-  margin-bottom: 1.75rem;
+  margin-bottom: var(--space-3);
 }
 
 .store-section + .store-section {
-  padding-top: 1.5rem;
+  padding-top: var(--space-3);
   border-top: 1px solid var(--border-subtle);
 }
 
@@ -73,14 +73,14 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.75rem;
-  margin-bottom: 0.85rem;
+  gap: var(--space-1h);
+  margin-bottom: var(--space-1h);
 }
 
 .store-section__title {
   margin: 0;
   font-size: var(--font-size-lg);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   letter-spacing: -0.01em;
 }
@@ -95,15 +95,15 @@ pub const PLUGINS_CSS: &str = r#"
 .featured-packs {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
-  gap: 1rem;
+  gap: var(--space-2);
 }
 
 .featured-pack {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
-  padding: 1.15rem 1.25rem;
+  gap: var(--space-1h);
+  padding: var(--space-2h) var(--space-2h);
   background: linear-gradient(155deg, var(--primary-bg) 0%, var(--bg-card) 58%);
   border: 1px solid var(--border-highlight);
   border-radius: var(--radius-lg);
@@ -128,7 +128,7 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: var(--space-1h);
 }
 
 .featured-pack__icon {
@@ -147,7 +147,7 @@ pub const PLUGINS_CSS: &str = r#"
 .featured-pack__title {
   margin: 0;
   font-size: var(--font-size-lg);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -155,7 +155,7 @@ pub const PLUGINS_CSS: &str = r#"
   margin: 0;
   font-size: var(--font-size-sm);
   color: var(--text-dim);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -167,8 +167,8 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding-top: 0.75rem;
+  gap: var(--space-1h);
+  padding-top: var(--space-1h);
   border-top: 1px solid var(--border-subtle);
 }
 
@@ -176,15 +176,15 @@ pub const PLUGINS_CSS: &str = r#"
 .store-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: var(--space-2);
 }
 
 .store-card {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
-  padding: 1.05rem 1.15rem;
+  gap: var(--space-1h);
+  padding: var(--space-2) var(--space-2h);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-lg);
@@ -208,7 +208,7 @@ pub const PLUGINS_CSS: &str = r#"
 .store-card__head {
   display: flex;
   align-items: flex-start;
-  gap: 0.85rem;
+  gap: var(--space-1h);
 }
 
 .store-card__icon {
@@ -254,20 +254,20 @@ pub const PLUGINS_CSS: &str = r#"
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 0.25rem;
+  gap: var(--space-xs);
 }
 
 .store-card__title-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: var(--space-1);
 }
 
 .store-card__title {
   margin: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -278,7 +278,7 @@ pub const PLUGINS_CSS: &str = r#"
   margin: 0;
   font-size: var(--font-size-sm);
   color: var(--text-dim);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -289,7 +289,7 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
+  gap: var(--space-1);
 }
 
 .store-card__foot {
@@ -297,8 +297,8 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding-top: 0.7rem;
+  gap: var(--space-1h);
+  padding-top: var(--space-1h);
   border-top: 1px solid var(--border-subtle);
 }
 
@@ -311,14 +311,14 @@ pub const PLUGINS_CSS: &str = r#"
 .store-card__actions {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: var(--space-1);
 }
 
 /* --- Cartes Dépôts --- */
 .repo-list {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(22rem, 1fr));
-  gap: 1rem;
+  gap: var(--space-2);
 }
 
 .repo-card__url {
@@ -336,12 +336,12 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.85rem;
-  padding: 0.85rem 1rem;
+  gap: var(--space-1h);
+  padding: var(--space-1h) var(--space-2);
   border-radius: var(--radius-md);
   border: 1px solid var(--border-color);
   background: var(--bg-elevated);
-  margin-bottom: 1rem;
+  margin-bottom: var(--space-2);
 }
 
 .status-banner[data-tone="success"] {
@@ -362,14 +362,14 @@ pub const PLUGINS_CSS: &str = r#"
 .status-banner__content {
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: var(--space-xs);
   min-width: 0;
 }
 
 .status-banner__title {
   margin: 0;
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -386,11 +386,11 @@ pub const PLUGINS_CSS: &str = r#"
   background: var(--bg-elevated);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
-  padding: 0.65rem 0.85rem;
+  padding: var(--space-1h) var(--space-1h);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.75rem;
+  gap: var(--space-1h);
   color: var(--text-main);
   text-align: left;
   cursor: pointer;
@@ -410,14 +410,14 @@ pub const PLUGINS_CSS: &str = r#"
 .dep-link__main {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-1);
   min-width: 0;
 }
 
 .dep-link__meta {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: var(--space-1);
   flex-shrink: 0;
 }
 
@@ -427,8 +427,8 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.3rem;
-  padding: 0.5rem 0.6rem;
+  gap: var(--space-xs);
+  padding: var(--space-1) var(--space-1);
   border-radius: var(--radius-md);
   background: var(--bg-elevated);
   border: 1px solid var(--border-subtle);
@@ -437,15 +437,15 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-mini__node {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
+  gap: var(--space-xs);
   max-width: 10rem;
-  padding: 0.2rem 0.45rem;
+  padding: var(--space-xs) var(--space-1);
   border-radius: var(--radius-sm);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
   border-left: 3px solid var(--component-accent, var(--primary));
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
 }
 
@@ -462,32 +462,32 @@ pub const PLUGINS_CSS: &str = r#"
 
 .flow-mini__more {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
-  padding: 0.15rem 0.35rem;
+  padding: var(--space-hair) var(--space-xs);
 }
 
 /* --- Diagramme visuel d'un flux dans le tiroir d'inspection --- */
 .flow-diagram {
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
-  margin: 0.75rem 0 1rem;
+  gap: var(--space-1h);
+  margin: var(--space-1h) 0 var(--space-2);
 }
 
 .flow-diagram__head {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  gap: var(--space-1);
 }
 
 .flow-diagram__canvas {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.35rem;
-  padding: 0.9rem;
+  gap: var(--space-xs);
+  padding: var(--space-2);
   border-radius: var(--radius-md);
   background: var(--bg-elevated);
   border: 1px solid var(--border-color);
@@ -496,7 +496,7 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__connector {
   display: flex;
   justify-content: center;
-  line-height: 1;
+  line-height: var(--line-height-none);
 }
 
 .flow-diagram__arrow {
@@ -507,7 +507,7 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__layer {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.6rem;
+  gap: var(--space-1);
 }
 
 .flow-diagram__layer.is-branch {
@@ -517,8 +517,8 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__node {
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
-  padding: 0.65rem 0.75rem;
+  gap: var(--space-1);
+  padding: var(--space-1h) var(--space-1h);
   border-radius: var(--radius-md);
   background: var(--bg-card);
   border: 1px solid var(--border-color);
@@ -528,22 +528,22 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__ports {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: var(--space-xs);
 }
 
 .flow-diagram__port {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--primary);
   background: var(--primary-bg);
-  padding: 0.1rem 0.45rem;
+  padding: var(--space-hair) var(--space-1);
   border-radius: var(--radius-pill);
 }
 
 .flow-diagram__node-head {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
+  gap: var(--space-1);
   min-width: 0;
 }
 
@@ -563,12 +563,12 @@ pub const PLUGINS_CSS: &str = r#"
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.1rem;
+  gap: var(--space-hair);
 }
 
 .flow-diagram__node-title {
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -584,7 +584,7 @@ pub const PLUGINS_CSS: &str = r#"
 .flow-diagram__chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: var(--space-xs);
 }
 
 @media (max-width: 640px) {
@@ -604,7 +604,7 @@ pub const PLUGINS_CSS: &str = r#"
 .tok-comment { color: var(--text-dim); font-style: italic; }
 .tok-string { color: var(--success); }
 .tok-number { color: var(--warning); }
-.tok-keyword { color: var(--primary); font-weight: 600; }
+.tok-keyword { color: var(--primary); font-weight: var(--font-weight-semibold); }
 .tok-function { color: var(--info); }
 .tok-variable { color: var(--accent); }
 .tok-operator { color: var(--text-dim); }
@@ -612,14 +612,14 @@ pub const PLUGINS_CSS: &str = r#"
 .install-plan {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: var(--space-2);
 }
 
 .install-plan__section {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.75rem;
+  gap: var(--space-1);
+  padding: var(--space-1h);
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
 }
@@ -638,7 +638,7 @@ pub const PLUGINS_CSS: &str = r#"
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.4rem;
+  gap: var(--space-1);
 }
 
 .install-plan__actions {

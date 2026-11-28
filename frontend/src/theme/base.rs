@@ -25,7 +25,7 @@ pub const BASE_CSS: &str = r#"
   border-radius: var(--radius-sm);
   z-index: 9999;
   text-decoration: none;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   transition: top 0.2s ease;
 }
 
@@ -156,7 +156,7 @@ pub const BASE_CSS: &str = r#"
 }
 
 .brand-name {
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   font-size: var(--font-size-sm);
   white-space: nowrap;
 }
@@ -176,7 +176,7 @@ pub const BASE_CSS: &str = r#"
   background: var(--primary-bg);
   color: var(--primary);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -203,7 +203,7 @@ pub const BASE_CSS: &str = r#"
 
 .nav-group-label {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-dim);
@@ -224,7 +224,7 @@ pub const BASE_CSS: &str = r#"
   border: 1px solid transparent;
   color: var(--text-dim);
   font-size: var(--font-size-sm);
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   cursor: pointer;
   text-align: left;
   user-select: none;
@@ -245,7 +245,7 @@ pub const BASE_CSS: &str = r#"
 .tab-btn[aria-current="page"] {
   background-color: var(--primary-bg);
   color: var(--primary);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   border-color: color-mix(in srgb, var(--primary) 35%, transparent);
   box-shadow: inset 3px 0 0 var(--primary);
 }
@@ -272,8 +272,8 @@ pub const BASE_CSS: &str = r#"
   padding: 0 0.4rem;
   border-radius: var(--radius-pill);
   font-size: var(--font-size-xs);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
   font-variant-numeric: tabular-nums;
   background: var(--bg-subtle);
   color: var(--text-dim);
@@ -335,7 +335,7 @@ pub const BASE_CSS: &str = r#"
   align-items: center;
   justify-content: center;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   flex-shrink: 0;
 }
 
@@ -348,7 +348,7 @@ pub const BASE_CSS: &str = r#"
 
 .sidebar-user-name {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -425,7 +425,7 @@ pub const BASE_CSS: &str = r#"
 .theme-segmented__btn[aria-pressed="true"] {
   background-color: var(--bg-subtle);
   color: var(--text-main);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 /* Déconnexion : un bouton discret à côté du thème, toujours accessible. */
@@ -593,7 +593,7 @@ body[data-filter-sheet] .topbar-search {
 /* Compteur de correspondances réactif (ex: 3 sur 12) */
 .search-match-count {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   padding: 0.15rem 0.45rem;
   border-radius: 12px;
   background-color: rgba(88, 166, 255, 0.15);
@@ -645,7 +645,7 @@ body[data-filter-sheet] .topbar-search {
 }
 
 .filter-sheet__title {
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   margin-right: auto;
 }
@@ -656,14 +656,14 @@ body[data-filter-sheet] .topbar-search {
   color: var(--primary);
   font: inherit;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   cursor: pointer;
 }
 
 .filter-sheet__label {
   margin: 0 0 0.4rem;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-dim);
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -701,7 +701,7 @@ body[data-filter-sheet] .topbar-search {
 .topbar-crumb {
   min-height: 1.2em;
   font-size: var(--font-size-xs);
-  line-height: 1.2;
+  line-height: var(--line-height-tight);
   color: var(--text-dim);
   white-space: nowrap;
 }
@@ -709,8 +709,8 @@ body[data-filter-sheet] .topbar-search {
 .topbar-title {
   margin: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
-  line-height: 1.3;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-snug);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -964,15 +964,15 @@ body[data-filter-sheet] .topbar-search {
 
 .stat-pill__label {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-dim);
 }
 
 .stat-pill__value {
   font-size: var(--font-size-xl);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   font-variant-numeric: tabular-nums;
-  line-height: 1.15;
+  line-height: var(--line-height-tight);
   color: var(--text-main);
 }
 
@@ -990,7 +990,7 @@ body[data-filter-sheet] .topbar-search {
 
 .stat-pill__detail {
   font-size: var(--font-size-xs);
-  font-weight: 500;
+  font-weight: var(--font-weight-medium);
   color: var(--text-muted);
   white-space: nowrap;
 }
@@ -1006,8 +1006,8 @@ body[data-filter-sheet] .topbar-search {
   color: var(--text-dim);
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);
-  font-weight: 600;
-  line-height: 1.2;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
@@ -1047,7 +1047,7 @@ body[data-filter-sheet] .topbar-search {
   background-color: var(--bg-subtle);
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   border: 1px solid var(--border-color);
 }
 
@@ -1137,7 +1137,7 @@ body[data-filter-sheet] .topbar-search {
 }
 
 .insights-total {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
 }
 
@@ -1207,7 +1207,7 @@ body[data-filter-sheet] .topbar-search {
 }
 
 .storage-val {
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);

@@ -113,8 +113,12 @@ pub fn generate_global_tokens_css() -> String {
   --control-check-size: 16px;
 
   /* --- Échelle d'espacement (mise en page aérée) --- */
+  --space-hair: 0.125rem;
+  --space-xs: 0.25rem;
   --space-1: 0.5rem;
+  --space-1h: 0.75rem;
   --space-2: 1rem;
+  --space-2h: 1.25rem;
   --space-3: 1.5rem;
   --space-4: 2rem;
 
@@ -125,6 +129,13 @@ pub fn generate_global_tokens_css() -> String {
   --radius-md: {radius_md};
   --radius-lg: {radius_lg};
   --radius-pill: {radius_pill};
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-none: 1;
+  --line-height-tight: 1.2;
+  --line-height-snug: 1.35;
+  --line-height-normal: 1.5;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
@@ -162,7 +173,7 @@ html, body {{
   background-color: var(--bg-app);
   color: var(--text-main);
   font-family: var(--font-sans);
-  line-height: 1.5;
+  line-height: var(--line-height-normal);
   font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

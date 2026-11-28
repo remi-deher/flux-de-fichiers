@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.94.0](https://github.com/remi-deher/flux-de-fichiers/compare/v0.93.0...v0.94.0) (2026-11-28)
+
+
+### Features
+
+* **frontend:** jetons d'espacement et de typographie pour les écrans Flux, Script et Catalogue ([e5f5de7](https://github.com/remi-deher/flux-de-fichiers/commit/e5f5de70fa9ef5379c74dd1e1b3f17f90f665579))
+* **frontend:** jetons d'espacement et de typographie pour les écrans Flux, Script et Catalogue ([cfb358e](https://github.com/remi-deher/flux-de-fichiers/commit/cfb358e8ae6893e83d23071b14a9c7d3e6757f8f))
+
 ## [0.93.0](https://github.com/remi-deher/flux-de-fichiers/compare/v0.92.0...v0.93.0) (2026-11-27)
 
 

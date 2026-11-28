@@ -12,6 +12,17 @@ Le central sert `dist/index.html` pour toute route d'interface et `dist/pkg/` po
 Ces deux sorties sont générées et ne sont pas versionnées : le `Dockerfile` et `npm run dev`
 les produisent, `cargo run -p forgearr-frontend` génère la page à la main.
 
+## Jetons de mise en page
+
+Le CSS n'utilise aucune valeur littérale pour ces propriétés (des tests du thème le vérifient) :
+
+- espacements (`padding`, `margin`, `gap`) des écrans Flux, éditeur de script et Catalogue :
+  `--space-hair`, `--space-xs`, `--space-1`, `--space-1h`, `--space-2`, `--space-2h`, `--space-3`,
+  `--space-4` ;
+- tailles de texte : `--font-size-*` ;
+- graisses : `--font-weight-medium`, `-semibold`, `-bold` ;
+- interlignes : `--line-height-none`, `-tight`, `-snug`, `-normal`.
+
 ## Construire
 
 L'image le fait (`Dockerfile`) ; à la main :

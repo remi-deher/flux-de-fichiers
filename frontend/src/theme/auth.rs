@@ -84,7 +84,7 @@ pub const AUTH_CSS: &str = r#"
 
 .auth-role-card__badge {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-dim);
@@ -92,13 +92,13 @@ pub const AUTH_CSS: &str = r#"
 
 .auth-role-card__title {
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
 .auth-role-card__desc {
   font-size: var(--font-size-xs);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
   color: var(--text-dim);
 }
 
@@ -110,13 +110,13 @@ pub const AUTH_CSS: &str = r#"
 }
 
 .auth-gate__name {
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
 .auth-gate__title {
   font-size: var(--font-size-2xl);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -141,7 +141,7 @@ pub const AUTH_CSS: &str = r#"
   background-color: var(--warning-bg);
   color: var(--warning);
   font-size: var(--font-size-xs);
-  line-height: 1.45;
+  line-height: var(--line-height-normal);
 }
 
 .auth-gate__submit {

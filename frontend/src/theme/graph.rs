@@ -57,7 +57,7 @@ pub const GRAPH_CSS: &str = r#"
   background: transparent;
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
   white-space: nowrap;
   overflow: hidden;
@@ -152,7 +152,7 @@ pub const GRAPH_CSS: &str = r#"
 .flow-palette__title {
   margin: 0;
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -167,7 +167,7 @@ pub const GRAPH_CSS: &str = r#"
   background: var(--bg-subtle);
   color: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .flow-palette__header-actions {
@@ -197,7 +197,7 @@ pub const GRAPH_CSS: &str = r#"
 .flow-palette__insertion-text {
   flex: 1;
   min-width: 0;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
 }
 
 .flow-palette__search {
@@ -261,7 +261,7 @@ pub const GRAPH_CSS: &str = r#"
   align-items: center;
   justify-content: space-between;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-dim);
@@ -341,7 +341,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .flow-palette__card-title {
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -354,7 +354,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .flow-palette__card-plus {
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-muted);
 }
 
@@ -387,7 +387,7 @@ pub const GRAPH_CSS: &str = r#"
   gap: 0.5rem;
   flex-wrap: wrap;
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
 }
 
@@ -492,14 +492,14 @@ pub const GRAPH_CSS: &str = r#"
 
 .canvas-drop-ghost__badge {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--primary);
   letter-spacing: 0.02em;
 }
 
 .canvas-drop-ghost__title {
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -584,12 +584,12 @@ pub const GRAPH_CSS: &str = r#"
   display: flex;
   flex-direction: column;
   gap: 0.02rem;
-  line-height: 1.15;
+  line-height: var(--line-height-tight);
 }
 
 .canvas-node__domain {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--node-accent, var(--primary));
@@ -605,7 +605,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .canvas-node__step {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-muted);
   padding: 0.08rem 0.34rem;
   border-radius: var(--radius-pill);
@@ -643,7 +643,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .canvas-node__title {
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -660,7 +660,7 @@ pub const GRAPH_CSS: &str = r#"
   background: var(--warning-bg);
   color: var(--warning);
   font-size: var(--font-size-xs);
-  font-weight: 800;
+  font-weight: var(--font-weight-bold);
 }
 
 .canvas-node__subtitle {
@@ -692,7 +692,7 @@ pub const GRAPH_CSS: &str = r#"
   border: 1px solid var(--border-subtle);
   font-family: var(--font-mono);
   font-size: var(--font-size-xs);
-  line-height: 1.25;
+  line-height: var(--line-height-tight);
 }
 
 .canvas-node__chip-key {
@@ -703,7 +703,7 @@ pub const GRAPH_CSS: &str = r#"
 .canvas-node__chip-val {
   min-width: 0;
   color: var(--text-main);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -803,8 +803,8 @@ pub const GRAPH_CSS: &str = r#"
   border: 1.5px solid var(--port-color);
   color: var(--port-color);
   font-size: var(--font-size-xs);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
   box-shadow: var(--shadow-sm);
   transition: transform 0.14s ease, background-color 0.14s ease;
 }
@@ -834,8 +834,8 @@ pub const GRAPH_CSS: &str = r#"
   background: var(--bg-card);
   color: var(--primary);
   font-size: var(--font-size-xs);
-  font-weight: 700;
-  line-height: 1;
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -976,7 +976,7 @@ pub const GRAPH_CSS: &str = r#"
 .flow-wire__badge text {
   fill: var(--text-dim);
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
 }
 
 .flow-wire__badge[data-tone="success"] rect {
@@ -1018,7 +1018,7 @@ pub const GRAPH_CSS: &str = r#"
 .flow-wire__insert-plus {
   fill: var(--primary);
   font-size: var(--font-size-sm);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   pointer-events: none;
 }
 
@@ -1069,7 +1069,7 @@ pub const GRAPH_CSS: &str = r#"
   justify-content: center;
   cursor: pointer;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
 }
 
@@ -1144,7 +1144,7 @@ pub const GRAPH_CSS: &str = r#"
   background: var(--bg-subtle);
   color: var(--text-main);
   font-size: var(--font-size-xs);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   cursor: pointer;
 }
 
@@ -1233,7 +1233,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .flow-quick-add__group-label {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--text-muted);
@@ -1276,7 +1276,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .flow-quick-add__label {
   font-size: var(--font-size-sm);
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
@@ -1364,7 +1364,7 @@ pub const GRAPH_CSS: &str = r#"
 
 .flow-inspector__eyebrow {
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-muted);
@@ -1379,14 +1379,14 @@ pub const GRAPH_CSS: &str = r#"
   background: color-mix(in srgb, var(--node-accent, var(--primary)) 14%, transparent);
   color: var(--node-accent, var(--primary));
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   width: fit-content;
 }
 
 .flow-inspector__title {
   margin: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
   overflow: hidden;
   text-overflow: ellipsis;
@@ -1413,7 +1413,7 @@ pub const GRAPH_CSS: &str = r#"
 .flow-inspector__section-title {
   margin: 0;
   font-size: var(--font-size-xs);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--text-dim);

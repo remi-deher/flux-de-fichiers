@@ -56,7 +56,7 @@ pub const WIDGETS_CSS: &str = r#"
   flex: 1;
   min-width: 0;
   font-size: var(--font-size-md);
-  font-weight: 700;
+  font-weight: var(--font-weight-bold);
   color: var(--text-main);
 }
 
@@ -150,7 +150,7 @@ button.widget-row:hover {
   flex: 1;
   min-width: 0;
   overflow: hidden;
-  font-weight: 600;
+  font-weight: var(--font-weight-semibold);
   color: var(--text-main);
   text-overflow: ellipsis;
   white-space: nowrap;

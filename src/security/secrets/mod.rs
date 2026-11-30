@@ -4,8 +4,8 @@
 //! déchiffrer les valeurs qui portent encore leur identifiant.
 
 pub mod recovery_kit;
-pub mod rotation;
 mod retired_keys;
+pub mod rotation;
 pub use retired_keys::{clear_retired_keys, retire_key, retired_keys_path};
 
 use crate::{

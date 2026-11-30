@@ -118,7 +118,7 @@ Les autres routes gardent leur nom : `accounts`, `artifacts`, `auth`, `diagnosti
 | `src/worker/handoff.rs` | `src/workers/agent/handoff.rs` |
 | `src/worker/held_tasks.rs` | `src/workers/agent/held_tasks.rs` |
 | `src/worker/lease_calls.rs` | `src/workers/agent/lease_calls.rs` |
-| `src/worker/lease_calls_tests.rs` | `src/workers/agent/lease_calls/tests.rs` |
+| `src/worker/lease_calls_tests.rs` | `src/workers/agent/lease_calls_tests.rs` (reste à côté : `lease_calls.rs` le charge par `#[path]`, à régulariser avec la scission de l'agent) |
 | `src/worker/local_apply.rs` | `src/workers/agent/local_apply.rs` |
 | `src/worker/result_pull.rs` | `src/workers/agent/result_pull.rs` |
 | `src/worker/startup_purge.rs` | `src/workers/agent/startup_purge.rs` |

@@ -14,7 +14,7 @@ services d'exécution :
 | `instance` | Choix du rôle au démarrage dans `src/app/instance.rs` ; central par défaut ou worker distant. |
 | `central` | API Axum, accès PostgreSQL et lancement de l'exécuteur local facultatif ; `src/api.rs`, façade `src/coordinator.rs`. |
 | `execution` | Remux MKVToolNix et validation des médias ; `src/media.rs`, façade `src/execution.rs`. |
-| `workers` | Worker distant HTTPS et exécuteur intégré au central ; `src/worker.rs`, `src/local_worker.rs`, façade `src/workers.rs`. |
+| `workers` | Worker distant HTTPS et exécuteur intégré au central ; `src/workers/agent/mod.rs`, `src/workers/embedded/mod.rs`, façade `src/workers.rs`. |
 | `storage` | Sources, empreintes, fichiers de résultat et publication ; `src/storage.rs`, `src/api/transfers.rs`. |
 | `security` | Autorisation API, TLS et configuration des secrets ; `src/security/auth.rs`, `src/app/config.rs`, façade `src/security.rs`. |
 | `flows` | Emplacement réservé aux définitions de flux ; aucun moteur ni catalogue n'est livré. |

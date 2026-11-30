@@ -5,6 +5,7 @@
 
 pub mod recovery_kit;
 mod retired_keys;
+pub mod rotation;
 pub use retired_keys::{clear_retired_keys, retire_key, retired_keys_path};
 
 use crate::{

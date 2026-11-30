@@ -1,4 +1,5 @@
 mod artifacts;
+pub mod backup;
 mod enrollment;
 mod failure_flows;
 mod flow_samples;

@@ -64,7 +64,7 @@ Cette architecture est détaillée dans quatre documents complémentaires :
 
 Une fois cette phase de cadrage et de conception validée par le coordinateur et l'utilisateur, l'implémentation applicative pourra se déployer selon les étapes suivantes :
 
-1. **Module `telemetry` côté Rust** : implémentation dans `src/telemetry.rs` des structures et de la lecture non bloquante de `/proc` et `/sys`.
+1. **Module `telemetry` côté Rust** : implémentation dans `src/app/telemetry.rs` des structures et de la lecture non bloquante de `/proc` et `/sys`.
 2. **Migration du schéma de base de données** : ajout des colonnes ou de la table dédiée au stockage des métriques instantanées remontées lors des heartbeats des workers.
 3. **Gestionnaire de cache `tools_cache`** : implémentation de la vérification SHA-256, du verrouillage inter-processus et de l'extraction sans shell dans `src/tools/cache.rs`.
 4. **Exécuteur de macro-blocs** : implémentation de la boucle séquentielle d'exécution des étapes, de l'isolation sandbox et de la politique `errorPolicy: stop`.
